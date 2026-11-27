@@ -17,6 +17,9 @@
 
 ### 2026
 
+* 2026.11.27 [Zenn:Git worktreeとtriangular workflowで機能ブランチを管理する](https://zenn.dev/yoichi/articles/git-triangular-workflow)
+* 2026.11.15 [Blog:「アブダクション英語学習法」で学び方について学ぶ](https://yoichi22.hatenablog.com/entry/2026/11/15/225533)
+* 2026.11.14 [sizu.me:フィードバックと具体例](https://sizu.me/yoichi22/posts/6fzccwv170rb)
 * 2026.10.01 [Zenn:Gitがブランチを推測できないときのヒント改善](https://zenn.dev/yoichi/articles/git-dwim-failure-advice)
 * 2026.09.26 [Zenn:Gitのorphanブランチのつくりかた](https://zenn.dev/yoichi/articles/git-create-orphan-branch)
 * 2026.09.06 [Zenn:git worktreeを移動してもリンクが切れないようにする](https://zenn.dev/yoichi/articles/git-position-independent-worktree-links)
